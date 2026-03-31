@@ -8,7 +8,7 @@
     "build": "parcel build index.html"
   },
   "dependencies": {
-    "multiformats": "11.0.1",
+    "multiformats": "11.0.2",
     "parcel-bundler": "^1.6.1"
   },
   "devDependencies": {
